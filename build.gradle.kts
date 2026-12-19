@@ -1,10 +1,10 @@
 plugins {
-    `java-library`
+    java
     `maven-publish`
 }
 
 group = "com.shindoclient"
-version = "v0.1.0"
+version = "v1.1"
 
 java {
     withSourcesJar()
