@@ -16,7 +16,7 @@ import java.util.List;
 import java.util.regex.Pattern;
 
 /**
- * A toggleable feature shown in the Shindo mod menu.
+ * A toggleable feature shown in the Addons page of the mod menu.
  * Declare settings and listeners in the constructor. Listeners only fire while the module is enabled.
  */
 public abstract class Module {

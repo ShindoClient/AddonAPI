@@ -4,7 +4,7 @@ import java.util.function.Consumer;
 import java.util.function.Supplier;
 
 /**
- * A value editable in the mod menu and saved in the player's profiles.
+ * A value editable in the Addons page and saved in the player's profiles.
  * Before the client binds it (that is, inside the module constructor) it holds the default value.
  */
 public abstract class Setting<T> {

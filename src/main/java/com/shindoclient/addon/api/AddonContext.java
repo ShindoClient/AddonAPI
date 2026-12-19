@@ -21,7 +21,7 @@ public interface AddonContext {
     /** Listeners registered here are always active, regardless of any module state. */
     EventBus events();
 
-    /** Adds a module to the mod menu. Module ids must be unique within the addon. */
+    /** Adds a module to the Addons page. Module ids must be unique within the addon. */
     void register(Module module);
 
     /** Registers a chat command: typing ".name a b" calls the handler with ["a", "b"]. */
